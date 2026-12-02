@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "twistflat",
+  "version": "${version}",
+  "name": "Twist Flat Screen",
+  "description": "Twists and flattens your screen.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.twistflat.TwistFlatClient"]
+  },
+  "mixins": ["twistflat.mixins.json"]
+}
